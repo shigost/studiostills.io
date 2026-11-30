@@ -9,7 +9,6 @@ import { AuthPortal } from "./components/AuthPortal";
 import { TextTrail } from "./components/TextTrail";
 import { ProjectArchive } from "./components/ProjectArchive";
 import { SuccessStoriesPage } from "./components/SuccessStoriesPage";
-import { Testimonials } from "./components/Testimonials";
 import { NewsletterSignup } from "./components/NewsletterSignup";
 import { Blog } from "./components/Blog";
 import { CustomerDashboard } from "./components/CustomerDashboard";
@@ -1023,28 +1022,7 @@ export default function App() {
         </div>
       </section>
 
-      {/* Client Reviews */}
-      <section className="py-20" id="reviews-section">
-        <div className="container mx-auto px-6">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl font-bold mb-4">Client Reviews</h2>
-            <p className="text-muted-foreground">Trusted by founders and industry leaders</p>
-          </div>
-          <Testimonials limit={3} />
-          
-          <div className="mt-12 text-center">
-            <Button 
-              variant="outline" 
-              onClick={() => handleNavigate('reviews')}
-              className="premium-button glass-white hover:glass-accent-emerald"
-            >
-              Read All Success Stories
-              <ArrowRight className="ml-2 w-4 h-4" />
-            </Button>
-          </div>
-        </div>
-      </section>
-
+      
       {/* Newsletter Signup */}
       <section className="py-20 relative z-10">
         <div className="container mx-auto px-6 max-w-4xl">
