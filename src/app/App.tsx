@@ -10,6 +10,7 @@ import { TextTrail } from "./components/TextTrail";
 import { ProjectArchive } from "./components/ProjectArchive";
 import { SuccessStoriesPage } from "./components/SuccessStoriesPage";
 import { NewsletterSignup } from "./components/NewsletterSignup";
+import { ServicesTicker } from "./components/ServicesTicker";
 import { Blog } from "./components/Blog";
 import { CustomerDashboard } from "./components/CustomerDashboard";
 import { SiteNavigation } from "./components/SiteNavigation";
@@ -496,7 +497,7 @@ export default function App() {
           </div>
         </div>
       </section>
-
+      <ServicesTicker />
       {/* The Stats Section */}
       <section className="py-12 relative z-10">
         <div className="container mx-auto px-6">
